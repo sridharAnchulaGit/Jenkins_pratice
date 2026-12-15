@@ -1,2 +1,2 @@
 # mindcircuit18d
-mindcircuit18d
+mindcircuit18
