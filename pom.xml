@@ -4,8 +4,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>-Devops-release</artifactId>
-	    <version>1.2.3-release</version>
+    <artifactId>-Devops-SNAPCHAT</artifactId>
+	    <version>2.2.3-SNAPCHAT</version>
     <packaging>war</packaging>
 
 	<properties>
