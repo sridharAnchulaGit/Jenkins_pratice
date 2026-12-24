@@ -5,7 +5,7 @@
 
     <groupId>com.example</groupId>
     <artifactId>devops-vc</artifactId>
-    <version>4.2.3-SNAPCHAT</version>
+	    <version>1.2.3-release</version>
     <packaging>war</packaging>
 
 	<properties>
