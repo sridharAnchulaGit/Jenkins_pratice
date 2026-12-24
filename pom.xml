@@ -4,8 +4,8 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.example</groupId>
-    <artifactId>-Devops-release-2</artifactId>
-	<version>1.1.2-release</version>
+    <artifactId>-Devops-SNAPSHOT-2</artifactId>
+	<version>2.1.1-SNAPSHOT</version>
     <packaging>war</packaging>
 
 	<properties>
